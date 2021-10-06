@@ -23,3 +23,8 @@ SQL Server instanssi tarvitsee liikenteen sallimisen sen käyttämän TCP-portin
 
 # SQL Server Management Studio SSMS
 Graafinen hallintatyökalu asennettiin seuraavan hakemistoon: 'C:\Program Files (x86)\Microsoft SQL Server Management Studio 18'
+
+Asetusmuunnokset
+
+Sovelluskehitystä varten sallitaan tietokannan rakenteiden muuttaminen siten, että dataa sisältävä taulu voidaan tuhota. asetus löytyy Tools- valikosta valinnasta Options. 
+
