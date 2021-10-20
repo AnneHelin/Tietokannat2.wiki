@@ -22,5 +22,5 @@ Stack Builder Installation Directory: C:\Program Files\PostgreSQL\10
 ### Stackbuilder komponentit
 Web-palvelu hakemisto 'C:\Program Files (x86)\edb\pem\httpd', portti` Apache'8080'`
 .Net-ajurien asennushakemisto 'C:\Program Files (x86)\PostgreSQL\Npgsql'
-
+JDBC-ajurin hakemisto 
 #### pg bounder port 6432
