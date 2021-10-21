@@ -23,7 +23,18 @@ pgAdmin4 Installation Directory |`C:\Program Files\PostgreSQL\10\pgAdmin 4`|
 Stack Builder Installation Directory | `C:\Program Files\PostgreSQL\10|`
 
 ### Stackbuilder komponentit
-Web-palvelu hakemisto 'C:\Program Files (x86)\edb\pem\httpd', portti` Apache'8080'`
-.Net-ajurien asennushakemisto 'C:\Program Files (x86)\PostgreSQL\Npgsql'
+Valitut komponentit:
+* Language Pack v.2
+* PGBouncer
+* Slony -I
+* PostGIS v.3
+* Apache web server
+* Ajurit (Npgql, JDBC, ODBC 64)
+
+| Asetus | Arvo |
+| -- | -- |
+Web-palvelu hakemisto |'C:\Program Files (x86)\edb\pem\httpd'
+portti |` Apache'8080'`
+.Net-ajurien asennushakemisto | 'C:\Program Files (x86)\PostgreSQL\Npgsql'
 JDBC-ajurin hakemisto 
 #### pg bounder port 6432
